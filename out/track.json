@@ -29,7 +29,7 @@
 "추세선": {
 "raw": {
 "못 넘음": 207,
-"돌파": 288,
+"돌파": 289,
 "대기": 78
 },
 "n_ret": 185,
@@ -37,8 +37,8 @@
 "win": 31
 },
 "더미 받침": {
-"n": 1122,
-"good": 485,
+"n": 1125,
+"good": 483,
 "pct": 43
 },
 "기간": {
@@ -49,6 +49,22 @@
 "horizon": 5
 },
 "rows": [
+{
+"sym": "INFQ",
+"asof": "2026-12-01",
+"close": 8.06,
+"krw": false,
+"src": "실시간",
+"n_after": 0,
+"chip": "exit",
+"preds": [
+{
+"kind": "추세선",
+"price": 8.5,
+"slope": -0.021818181818181837
+}
+]
+},
 {
 "sym": "277810.KQ",
 "asof": "2026-12-01",
@@ -296,13 +312,16 @@
 "close": 7.28,
 "krw": false,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 10.71,
 "chip": "exit",
 "preds": [
 {
 "kind": "추세선",
 "price": 7.0125,
-"slope": -0.20124999999999993
+"slope": -0.20124999999999993,
+"result": "돌파",
+"break_day": 1
 }
 ]
 },
@@ -547,7 +566,7 @@
 "close": 7.05,
 "krw": false,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 3.26,
 "chip": "exit",
 "preds": [
@@ -1170,7 +1189,7 @@
 "close": 6.49,
 "krw": false,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": 8.63,
 "chip": "exit",
 "preds": [
@@ -1423,7 +1442,7 @@
 "close": 6.34,
 "krw": false,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": 2.37,
 "chip": "exit",
 "preds": [
@@ -1730,8 +1749,9 @@
 "close": 6.75,
 "krw": false,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": -6.07,
+"ret5": 19.41,
 "chip": "exit",
 "preds": [
 {
@@ -6133,6 +6153,7 @@
 "n_after": 5,
 "ret1": 3.56,
 "ret5": 18.53,
+"ret20": -1.1,
 "chip": "exit",
 "preds": [
 {
