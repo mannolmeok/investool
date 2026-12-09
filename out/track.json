@@ -14,36 +14,36 @@
 }
 },
 "천장": {
-"n": 117,
-"good": 71,
+"n": 118,
+"good": 72,
 "pct": 61,
 "raw": {
 "돌파": 29,
-"막힘": 71,
+"막힘": 72,
 "애매": 17,
 "안 옴": 17,
-"진행 중": 38,
-"대기": 3
+"진행 중": 39,
+"대기": 4
 }
 },
 "추세선": {
 "raw": {
-"못 넘음": 227,
-"돌파": 324,
-"대기": 85
+"못 넘음": 229,
+"돌파": 327,
+"대기": 92
 },
-"n_ret": 228,
+"n_ret": 231,
 "avg_ret_after": -0.34,
 "win": 33
 },
 "더미 받침": {
-"n": 1250,
-"good": 549,
-"pct": 44
+"n": 1262,
+"good": 565,
+"pct": 45
 },
 "기간": {
 "from": "2026-09-15",
-"to": "2026-12-08",
+"to": "2026-12-09",
 "실시간_시작": "2026-10-19"
 },
 "horizon": 5
@@ -51,8 +51,8 @@
 "rows": [
 {
 "sym": "294870.KS",
-"asof": "2026-12-08",
-"close": 25600.0,
+"asof": "2026-12-09",
+"close": 25800.0,
 "krw": true,
 "src": "실시간",
 "n_after": 0,
@@ -60,8 +60,236 @@
 "preds": [
 {
 "kind": "추세선",
-"price": 25055.5556,
+"price": 25016.6667,
 "slope": -38.888888888888886
+}
+]
+},
+{
+"sym": "277810.KQ",
+"asof": "2026-12-09",
+"close": 529000.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "추세선",
+"price": 642200.0,
+"slope": 7033.333333333333
+}
+]
+},
+{
+"sym": "259960.KS",
+"asof": "2026-12-09",
+"close": 198500.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "천장",
+"price": 199745.4167,
+"lines": [
+"SMA60",
+"SMA20",
+"볼린저 중심"
+]
+},
+{
+"kind": "추세선",
+"price": 206857.1429,
+"slope": -892.8571428571429
+}
+]
+},
+{
+"sym": "195870.KS",
+"asof": "2026-12-09",
+"close": 45300.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "추세선",
+"price": 51457.5,
+"slope": -347.5
+}
+]
+},
+{
+"sym": "098460.KQ",
+"asof": "2026-12-09",
+"close": 23400.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "천장",
+"price": 23792.5,
+"lines": [
+"SMA20",
+"볼린저 중심"
+]
+},
+{
+"kind": "추세선",
+"price": 27742.0,
+"slope": -152.0
+}
+]
+},
+{
+"sym": "074600.KQ",
+"asof": "2026-12-09",
+"close": 26350.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "받침",
+"price": 26107.5,
+"lines": [
+"SMA20",
+"볼린저 중심"
+]
+},
+{
+"kind": "추세선",
+"price": 29780.7692,
+"slope": -89.74358974358974
+}
+]
+},
+{
+"sym": "023160.KQ",
+"asof": "2026-12-09",
+"close": 23600.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "추세선",
+"price": 24200.0,
+"slope": 141.07142857142858
+}
+]
+},
+{
+"sym": "011200.KS",
+"asof": "2026-12-09",
+"close": 24850.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "enter",
+"preds": [
+{
+"kind": "추세선",
+"price": 21619.2308,
+"slope": -80.76923076923077
+}
+]
+},
+{
+"sym": "005930.KS",
+"asof": "2026-12-09",
+"close": 182400.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "exit",
+"preds": [
+{
+"kind": "추세선",
+"price": 206057.6923,
+"slope": -1480.7692307692307
+}
+]
+},
+{
+"sym": "003160.KS",
+"asof": "2026-12-09",
+"close": 27100.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "받침",
+"price": 26632.5,
+"lines": [
+"SMA20",
+"볼린저 중심"
+]
+},
+{
+"kind": "추세선",
+"price": 29109.6154,
+"slope": -563.4615384615385
+}
+]
+},
+{
+"sym": "000660.KS",
+"asof": "2026-12-09",
+"close": 1229000.0,
+"krw": true,
+"src": "실시간",
+"n_after": 0,
+"chip": "wait",
+"preds": [
+{
+"kind": "추세선",
+"price": 1413000.0,
+"slope": -6000.0
+}
+]
+},
+{
+"sym": "INFQ",
+"asof": "2026-12-08",
+"close": 8.86,
+"krw": false,
+"src": "실시간",
+"n_after": 0,
+"chip": "hold",
+"preds": [
+{
+"kind": "추세선",
+"price": 10.6464,
+"slope": 0.028800000000000027
+}
+]
+},
+{
+"sym": "294870.KS",
+"asof": "2026-12-08",
+"close": 25600.0,
+"krw": true,
+"src": "실시간",
+"n_after": 1,
+"ret1": 0.78,
+"chip": "enter",
+"preds": [
+{
+"kind": "추세선",
+"price": 25055.5556,
+"slope": -38.888888888888886,
+"result": "돌파",
+"break_day": 1
 }
 ]
 },
@@ -71,13 +299,15 @@
 "close": 519000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 1.93,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 635166.6667,
-"slope": 7033.333333333333
+"slope": 7033.333333333333,
+"result": "대기"
 }
 ]
 },
@@ -87,7 +317,8 @@
 "close": 197800.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 0.35,
 "chip": "wait",
 "preds": [
 {
@@ -97,12 +328,14 @@
 "SMA60",
 "SMA20",
 "볼린저 중심"
-]
+],
+"result": "진행 중"
 },
 {
 "kind": "추세선",
 "price": 207750.0,
-"slope": -892.8571428571429
+"slope": -892.8571428571429,
+"result": "대기"
 }
 ]
 },
@@ -112,13 +345,15 @@
 "close": 45900.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -1.31,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 52337.037,
-"slope": -81.48148148148148
+"slope": -81.48148148148148,
+"result": "대기"
 }
 ]
 },
@@ -128,13 +363,15 @@
 "close": 24800.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -5.65,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 27465.3846,
-"slope": -294.87179487179486
+"slope": -294.87179487179486,
+"result": "대기"
 }
 ]
 },
@@ -144,13 +381,15 @@
 "close": 27100.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -2.77,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 29870.5128,
-"slope": -89.74358974358974
+"slope": -89.74358974358974,
+"result": "대기"
 }
 ]
 },
@@ -160,13 +399,16 @@
 "close": 23300.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 1.29,
 "chip": "enter",
 "preds": [
 {
 "kind": "추세선",
 "price": 20500.0,
-"slope": -350.0
+"slope": -350.0,
+"result": "돌파",
+"break_day": 1
 }
 ]
 },
@@ -176,13 +418,16 @@
 "close": 24050.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 3.33,
 "chip": "enter",
 "preds": [
 {
 "kind": "추세선",
 "price": 21700.0,
-"slope": -80.76923076923077
+"slope": -80.76923076923077,
+"result": "돌파",
+"break_day": 1
 }
 ]
 },
@@ -192,7 +437,8 @@
 "close": 187000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -2.46,
 "chip": "exit",
 "preds": [
 {
@@ -201,12 +447,14 @@
 "lines": [
 "SMA20",
 "볼린저 중심"
-]
+],
+"result": "대기"
 },
 {
 "kind": "추세선",
 "price": 207538.4615,
-"slope": -1480.7692307692307
+"slope": -1480.7692307692307,
+"result": "대기"
 }
 ]
 },
@@ -216,7 +464,8 @@
 "close": 26600.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": 1.88,
 "chip": "wait",
 "preds": [
 {
@@ -225,12 +474,14 @@
 "lines": [
 "SMA20",
 "볼린저 중심"
-]
+],
+"result": "진행 중"
 },
 {
 "kind": "추세선",
 "price": 29673.0769,
-"slope": -563.4615384615385
+"slope": -563.4615384615385,
+"result": "대기"
 }
 ]
 },
@@ -240,13 +491,15 @@
 "close": 1270000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -3.23,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 1419000.0,
-"slope": -6000.0
+"slope": -6000.0,
+"result": "대기"
 }
 ]
 },
@@ -256,13 +509,15 @@
 "close": 9.05,
 "krw": false,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -2.1,
 "chip": "hold",
 "preds": [
 {
 "kind": "추세선",
 "price": 10.3392,
-"slope": -0.09081632653061227
+"slope": -0.09081632653061227,
+"result": "대기"
 }
 ]
 },
@@ -272,7 +527,7 @@
 "close": 25400.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 0.79,
 "chip": "enter",
 "preds": [
@@ -300,7 +555,7 @@
 "close": 517000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 0.39,
 "chip": "wait",
 "preds": [
@@ -318,7 +573,7 @@
 "close": 195900.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 0.97,
 "chip": "wait",
 "preds": [
@@ -336,7 +591,7 @@
 "close": 44500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 3.15,
 "chip": "enter",
 "preds": [
@@ -355,7 +610,7 @@
 "close": 24250.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 2.27,
 "chip": "wait",
 "preds": [
@@ -382,7 +637,7 @@
 "close": 26500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 2.26,
 "chip": "enter",
 "preds": [
@@ -401,7 +656,7 @@
 "close": 23150.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 0.65,
 "chip": "enter",
 "preds": [
@@ -420,7 +675,7 @@
 "close": 24500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": -1.84,
 "chip": "enter",
 "preds": [
@@ -439,7 +694,7 @@
 "close": 185500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 0.81,
 "chip": "exit",
 "preds": [
@@ -458,7 +713,7 @@
 "close": 25650.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 3.7,
 "chip": "enter",
 "preds": [
@@ -477,7 +732,7 @@
 "close": 1234000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 2.92,
 "chip": "enter",
 "preds": [
@@ -496,7 +751,7 @@
 "close": 9.19,
 "krw": false,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": -1.52,
 "chip": "hold",
 "preds": [
@@ -514,7 +769,7 @@
 "close": 512000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": 0.98,
 "chip": "wait",
 "preds": [
@@ -532,7 +787,7 @@
 "close": 193900.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": 1.03,
 "chip": "wait",
 "preds": [
@@ -566,7 +821,7 @@
 "close": 46500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -4.3,
 "chip": "enter",
 "preds": [
@@ -625,7 +880,7 @@
 "close": 25250.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -3.96,
 "chip": "wait",
 "preds": [
@@ -668,7 +923,7 @@
 "close": 27400.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -3.28,
 "chip": "wait",
 "preds": [
@@ -702,7 +957,7 @@
 "close": 22050.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": 4.99,
 "chip": "enter",
 "preds": [
@@ -721,7 +976,7 @@
 "close": 23350.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": 4.93,
 "chip": "enter",
 "preds": [
@@ -789,7 +1044,7 @@
 "close": 188800.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -1.75,
 "chip": "exit",
 "preds": [
@@ -817,7 +1072,7 @@
 "close": 26550.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -3.39,
 "chip": "enter",
 "preds": [
@@ -845,7 +1100,7 @@
 "close": 1253000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -1.52,
 "chip": "wait",
 "preds": [
@@ -863,7 +1118,7 @@
 "close": 10.1,
 "krw": false,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -9.01,
 "chip": "target",
 "preds": [
@@ -881,7 +1136,7 @@
 "close": 596000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": -14.09,
 "chip": "wait",
 "preds": [
@@ -899,7 +1154,7 @@
 "close": 197700.0,
 "krw": true,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": -1.92,
 "chip": "wait",
 "preds": [
@@ -1081,7 +1336,7 @@
 "close": 201000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": -6.07,
 "chip": "exit",
 "preds": [
@@ -1100,7 +1355,7 @@
 "close": 1337000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": -6.28,
 "chip": "wait",
 "preds": [
@@ -1118,7 +1373,7 @@
 "close": 9.18,
 "krw": false,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": 10.02,
 "chip": "hold",
 "preds": [
@@ -1137,15 +1392,16 @@
 "close": 567000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": 5.11,
+"ret5": -6.7,
 "chip": "wait",
 "preds": [
 {
 "kind": "추세선",
 "price": 619000.0,
 "slope": 13000.0,
-"result": "대기"
+"result": "못 넘음"
 }
 ]
 },
@@ -1155,8 +1411,9 @@
 "close": 202000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": -2.13,
+"ret5": -1.73,
 "chip": "wait",
 "preds": [
 {
@@ -1166,13 +1423,13 @@
 "SMA20",
 "볼린저 중심"
 ],
-"result": "진행 중"
+"result": "막힘"
 },
 {
 "kind": "추세선",
 "price": 211321.4286,
 "slope": -892.8571428571429,
-"result": "대기"
+"result": "못 넘음"
 }
 ]
 },
@@ -1349,8 +1606,9 @@
 "close": 195500.0,
 "krw": true,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": 2.81,
+"ret5": -6.7,
 "chip": "exit",
 "preds": [
 {
@@ -1368,8 +1626,9 @@
 "close": 1291000.0,
 "krw": true,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": 3.56,
+"ret5": -4.8,
 "chip": "wait",
 "preds": [
 {
@@ -1387,8 +1646,9 @@
 "close": 8.06,
 "krw": false,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": 13.9,
+"ret5": 9.93,
 "chip": "exit",
 "preds": [
 {
@@ -1658,7 +1918,8 @@
 "price": 178338.8889,
 "slope": -3072.222222222222,
 "result": "돌파",
-"break_day": 1
+"break_day": 1,
+"ret_after": -6.7
 }
 ]
 },
@@ -1678,7 +1939,8 @@
 "price": 1107833.3333,
 "slope": -20833.333333333332,
 "result": "돌파",
-"break_day": 1
+"break_day": 1,
+"ret_after": -4.8
 }
 ]
 },
@@ -1698,7 +1960,8 @@
 "price": 7.0125,
 "slope": -0.20124999999999993,
 "result": "돌파",
-"break_day": 1
+"break_day": 1,
+"ret_after": 9.93
 }
 ]
 },
@@ -5737,6 +6000,7 @@
 "n_after": 5,
 "ret1": -0.72,
 "ret5": 16.95,
+"ret20": 52.01,
 "chip": "wait",
 "preds": [
 {
@@ -5767,6 +6031,7 @@
 "n_after": 5,
 "ret1": 2.15,
 "ret5": 0.46,
+"ret20": 1.38,
 "chip": "wait",
 "preds": [
 {
@@ -5917,6 +6182,7 @@
 "n_after": 5,
 "ret1": 0.97,
 "ret5": -5.49,
+"ret20": -11.46,
 "chip": "wait",
 "preds": [
 {
@@ -5936,6 +6202,7 @@
 "n_after": 5,
 "ret1": -1.8,
 "ret5": -10.42,
+"ret20": -3.76,
 "chip": "wait",
 "preds": [
 {
@@ -6192,6 +6459,7 @@
 "n_after": 5,
 "ret1": -3.21,
 "ret5": -18.22,
+"ret20": -8.28,
 "chip": "target",
 "preds": [
 {
