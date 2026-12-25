@@ -16521,5 +16521,20 @@
 }
 ],
 "chip": "enter"
+},
+{
+"sym": "INFQ",
+"asof": "2026-12-24",
+"close": 9.36,
+"krw": false,
+"src": "실시간",
+"preds": [
+{
+"kind": "추세선",
+"price": 10.68,
+"slope": -0.03000000000000001
+}
+],
+"chip": "target"
 }
 ]
