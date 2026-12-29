@@ -28,18 +28,18 @@
 },
 "추세선": {
 "raw": {
-"못 넘음": 290,
+"못 넘음": 291,
 "돌파": 415,
 "대기": 98
 },
-"n_ret": 301,
-"avg_ret_after": -0.73,
+"n_ret": 302,
+"avg_ret_after": -0.78,
 "win": 34
 },
 "더미 받침": {
 "n": 1631,
-"good": 760,
-"pct": 47
+"good": 751,
+"pct": 46
 },
 "기간": {
 "from": "2026-09-15",
@@ -49,6 +49,31 @@
 "horizon": 5
 },
 "rows": [
+{
+"sym": "INFQ",
+"asof": "2026-12-28",
+"close": 9.04,
+"krw": false,
+"src": "실시간",
+"n_after": 0,
+"chip": "hold",
+"preds": [
+{
+"kind": "천장",
+"price": 9.0828,
+"lines": [
+"SMA60",
+"SMA20",
+"볼린저 중심"
+]
+},
+{
+"kind": "추세선",
+"price": 10.84,
+"slope": 0.017499999999999922
+}
+]
+},
 {
 "sym": "294870.KS",
 "asof": "2026-12-28",
@@ -288,13 +313,15 @@
 "close": 9.36,
 "krw": false,
 "src": "실시간",
-"n_after": 0,
+"n_after": 1,
+"ret1": -3.42,
 "chip": "target",
 "preds": [
 {
 "kind": "추세선",
 "price": 10.68,
-"slope": -0.03000000000000001
+"slope": -0.03000000000000001,
+"result": "대기"
 }
 ]
 },
@@ -636,7 +663,7 @@
 "close": 9.11,
 "krw": false,
 "src": "실시간",
-"n_after": 1,
+"n_after": 2,
 "ret1": 2.74,
 "chip": "hold",
 "preds": [
@@ -914,7 +941,7 @@
 "close": 9.47,
 "krw": false,
 "src": "실시간",
-"n_after": 2,
+"n_after": 3,
 "ret1": -3.8,
 "chip": "target",
 "preds": [
@@ -1213,7 +1240,7 @@
 "close": 10.45,
 "krw": false,
 "src": "실시간",
-"n_after": 3,
+"n_after": 4,
 "ret1": -9.38,
 "chip": "target",
 "preds": [
@@ -1530,15 +1557,16 @@
 "close": 10.44,
 "krw": false,
 "src": "실시간",
-"n_after": 4,
+"n_after": 5,
 "ret1": 0.1,
+"ret5": -13.41,
 "chip": "target",
 "preds": [
 {
 "kind": "추세선",
 "price": 10.74,
 "slope": 0.016363636363636337,
-"result": "대기"
+"result": "못 넘음"
 }
 ]
 },
@@ -1984,7 +2012,8 @@
 "price": 9.96,
 "slope": -0.05999999999999996,
 "result": "돌파",
-"break_day": 1
+"break_day": 1,
+"ret_after": -13.41
 }
 ]
 },
@@ -6270,6 +6299,7 @@
 "n_after": 5,
 "ret1": 3.26,
 "ret5": 30.35,
+"ret20": 28.23,
 "chip": "exit",
 "preds": [
 {
@@ -18364,6 +18394,7 @@
 "ret1": -1.57,
 "ret5": -16.47,
 "ret20": -29.42,
+"ret60": -32.34,
 "preds": [
 {
 "kind": "천장",
